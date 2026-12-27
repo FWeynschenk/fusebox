@@ -23,7 +23,7 @@ There is no game server. Players connect to each other over WebRTC, one player's
 
 ## Publishing
 
-Live at https://flwe.nl/fusebox/. Copy everything except `tools/`, `README.md`, `package.json` and `src/dev.js` to `Fweynschenk.github.io/astro/public/fusebox/`, run `npm run build` in `astro/`, then commit and push `astro/public/fusebox` and `docs/fusebox`.
+Live at https://flwe.nl/fusebox/. Every push to `main` publishes it (`.github/workflows/publish.yml`), without `tools/`, `README.md`, `package.json` and `src/dev.js`.
 
 ## Files
 
